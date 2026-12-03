@@ -131,8 +131,8 @@
             "id": "2601860",
             "name": "Joosten, P.S.G. (Paul)"
           },
-          "home_rating": 1670.0,
-          "away_rating": 1841.0,
+          "home_rating": 1730.0,
+          "away_rating": 1791.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -151,8 +151,8 @@
             "id": "2600401",
             "name": "Ripken, J.J.P. (Just)"
           },
-          "home_rating": 1711.0,
-          "away_rating": 1836.0,
+          "home_rating": 1750.0,
+          "away_rating": 1881.0,
           "home_color": "white",
           "score": [
             0.0,
@@ -171,8 +171,8 @@
             "id": "2590497",
             "name": "Langbroek, J. (Jesper)"
           },
-          "home_rating": 1478.0,
-          "away_rating": 1750.0,
+          "home_rating": 1513.0,
+          "away_rating": 1708.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -191,8 +191,8 @@
             "id": "2609934",
             "name": "Plette, E. (Eibert)"
           },
-          "home_rating": 0.0,
-          "away_rating": 1639.0,
+          "home_rating": 1703.0,
+          "away_rating": 1717.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -211,8 +211,8 @@
             "id": "2605035",
             "name": "Broersen, J.T. (Jacco)"
           },
-          "home_rating": 1357.0,
-          "away_rating": 1537.0,
+          "home_rating": 1441.0,
+          "away_rating": 1552.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -232,7 +232,7 @@
             "name": "Heitinga, B.E. (Beer)"
           },
           "home_rating": 0.0,
-          "away_rating": 1483.0,
+          "away_rating": 1489.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -252,7 +252,7 @@
             "name": "Martensen, M. (Margriet)"
           },
           "home_rating": 0.0,
-          "away_rating": 1480.0,
+          "away_rating": 1471.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -272,7 +272,7 @@
             "name": "Verberne, R.J.M. (René)"
           },
           "home_rating": 0.0,
-          "away_rating": 1381.0,
+          "away_rating": 1340.0,
           "home_color": "white",
           "score": [
             0.5,
@@ -307,8 +307,8 @@
             "id": "2571822",
             "name": "Kingma, F. (Fedde)"
           },
-          "home_rating": 1744.0,
-          "away_rating": 1565.0,
+          "home_rating": 1740.0,
+          "away_rating": 1551.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -327,8 +327,8 @@
             "id": "2576255",
             "name": "Smit, T. (Tom)"
           },
-          "home_rating": 1650.0,
-          "away_rating": 1577.0,
+          "home_rating": 1651.0,
+          "away_rating": 1607.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -347,8 +347,8 @@
             "id": "2575834",
             "name": "Verduyn, B. (Ben)"
           },
-          "home_rating": 1681.0,
-          "away_rating": 1617.0,
+          "home_rating": 1692.0,
+          "away_rating": 1620.0,
           "home_color": "black",
           "score": [
             0.5,
@@ -367,7 +367,7 @@
             "id": "2605197",
             "name": "Eijk van den, M.M. (Martin)"
           },
-          "home_rating": 1624.0,
+          "home_rating": 1615.0,
           "away_rating": 1647.0,
           "home_color": "white",
           "score": [
@@ -387,8 +387,8 @@
             "id": "2573619",
             "name": "Enneman, R. (Robin)"
           },
-          "home_rating": 0.0,
-          "away_rating": 1466.0,
+          "home_rating": 1748.0,
+          "away_rating": 1452.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -407,8 +407,8 @@
             "id": "2609935",
             "name": "Veen van, J.G.E. (Erik)"
           },
-          "home_rating": 0.0,
-          "away_rating": 0.0,
+          "home_rating": 1200.0,
+          "away_rating": 1240.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -427,8 +427,8 @@
             "id": "2596262",
             "name": "Waninge, K. (Kai)"
           },
-          "home_rating": 1488.0,
-          "away_rating": 1411.0,
+          "home_rating": 1477.0,
+          "away_rating": 1393.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -447,7 +447,7 @@
             "id": "2587617",
             "name": "Liew, K. (Kaithlyn)"
           },
-          "home_rating": 1541.0,
+          "home_rating": 1535.0,
           "away_rating": 0.0,
           "home_color": "white",
           "score": [
@@ -483,7 +483,7 @@
             "id": "2609785",
             "name": "Rees van, S. (Sander)"
           },
-          "home_rating": 1701.0,
+          "home_rating": 1779.0,
           "away_rating": 0.0,
           "home_color": "black",
           "score": [
@@ -503,8 +503,8 @@
             "id": "2566425",
             "name": "Henneberke, G.A. (George)"
           },
-          "home_rating": 1700.0,
-          "away_rating": 1696.0,
+          "home_rating": 1705.0,
+          "away_rating": 1695.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -523,8 +523,8 @@
             "id": "2592787",
             "name": "Werkhoven, B. (Bram)"
           },
-          "home_rating": 1701.0,
-          "away_rating": 1648.0,
+          "home_rating": 1697.0,
+          "away_rating": 1638.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -543,8 +543,8 @@
             "id": "2605309",
             "name": "Evers, G.J. (Gert)"
           },
-          "home_rating": 1641.0,
-          "away_rating": 1591.0,
+          "home_rating": 1633.0,
+          "away_rating": 1571.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -564,7 +564,7 @@
             "name": "Evers, R. (Roel)"
           },
           "home_rating": 1547.0,
-          "away_rating": 1586.0,
+          "away_rating": 1573.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -584,7 +584,7 @@
             "name": "Atalyan, T. (Thomas)"
           },
           "home_rating": 1428.0,
-          "away_rating": 1578.0,
+          "away_rating": 1583.0,
           "home_color": "white",
           "score": [
             0.5,
@@ -603,8 +603,8 @@
             "id": "2571982",
             "name": "Hobert, J.G.J. (Jos)"
           },
-          "home_rating": 1429.0,
-          "away_rating": 1650.0,
+          "home_rating": 1444.0,
+          "away_rating": 1679.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -623,8 +623,8 @@
             "id": "2577079",
             "name": "Bouwhuis, G.J. (Jan)"
           },
-          "home_rating": 1409.0,
-          "away_rating": 1525.0,
+          "home_rating": 1420.0,
+          "away_rating": 1528.0,
           "home_color": "white",
           "score": [
             0.5,
@@ -659,8 +659,8 @@
             "id": "2582374",
             "name": "Zevenbergen, C. (Christiaan)"
           },
-          "home_rating": 1852.0,
-          "away_rating": 1544.0,
+          "home_rating": 1858.0,
+          "away_rating": 1571.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -680,7 +680,7 @@
             "name": "Winters, J.M.R. (Han)"
           },
           "home_rating": 1727.0,
-          "away_rating": 1692.0,
+          "away_rating": 1658.0,
           "home_color": "white",
           "score": [
             0.0,
@@ -699,8 +699,8 @@
             "id": "2569438",
             "name": "Deursen van, P.H. (Peter)"
           },
-          "home_rating": 1722.0,
-          "away_rating": 1555.0,
+          "home_rating": 1708.0,
+          "away_rating": 1542.0,
           "home_color": "black",
           "score": [
             0.5,
@@ -719,8 +719,8 @@
             "id": "2590457",
             "name": "Kamel, N. (Nadiem)"
           },
-          "home_rating": 1453.0,
-          "away_rating": 0.0,
+          "home_rating": 1495.0,
+          "away_rating": 1659.0,
           "home_color": "white",
           "score": [
             0.0,
@@ -739,7 +739,7 @@
             "id": "2595562",
             "name": "Schoenmakers, R.J.M. (René)"
           },
-          "home_rating": 1569.0,
+          "home_rating": 1552.0,
           "away_rating": 1331.0,
           "home_color": "black",
           "score": [
@@ -779,8 +779,8 @@
             "id": "2603115",
             "name": "Hbaidi, A.K.M. (Anoud)"
           },
-          "home_rating": 1256.0,
-          "away_rating": 1304.0,
+          "home_rating": 1261.0,
+          "away_rating": 1387.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -835,8 +835,8 @@
             "id": "2569438",
             "name": "Deursen van, P.H. (Peter)"
           },
-          "home_rating": 1836.0,
-          "away_rating": 1555.0,
+          "home_rating": 1881.0,
+          "away_rating": 1542.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -855,8 +855,8 @@
             "id": "2573683",
             "name": "Hooimeijer, A.M. (Ariën)"
           },
-          "home_rating": 1750.0,
-          "away_rating": 1660.0,
+          "home_rating": 1708.0,
+          "away_rating": 1655.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -875,8 +875,8 @@
             "id": "2582374",
             "name": "Zevenbergen, C. (Christiaan)"
           },
-          "home_rating": 1737.0,
-          "away_rating": 1544.0,
+          "home_rating": 1718.0,
+          "away_rating": 1571.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -895,8 +895,8 @@
             "id": "2590457",
             "name": "Kamel, N. (Nadiem)"
           },
-          "home_rating": 1637.0,
-          "away_rating": 0.0,
+          "home_rating": 1626.0,
+          "away_rating": 1659.0,
           "home_color": "white",
           "score": [
             0.0,
@@ -915,8 +915,8 @@
             "id": "2576927",
             "name": "Keulen van, C. (Kees)"
           },
-          "home_rating": 1639.0,
-          "away_rating": 1543.0,
+          "home_rating": 1717.0,
+          "away_rating": 1524.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -935,7 +935,7 @@
             "id": "2602561",
             "name": "Schouwenaar, J. (Jan)"
           },
-          "home_rating": 1537.0,
+          "home_rating": 1552.0,
           "away_rating": 1242.0,
           "home_color": "white",
           "score": [
@@ -955,8 +955,8 @@
             "id": "2603115",
             "name": "Hbaidi, A.K.M. (Anoud)"
           },
-          "home_rating": 1483.0,
-          "away_rating": 1304.0,
+          "home_rating": 1489.0,
+          "away_rating": 1387.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -975,7 +975,7 @@
             "id": "2608633",
             "name": "Vliet van, L. (Lucas)"
           },
-          "home_rating": 1480.0,
+          "home_rating": 1471.0,
           "away_rating": 0.0,
           "home_color": "white",
           "score": [
@@ -1011,8 +1011,8 @@
             "id": "2579824",
             "name": "Rabbers, L.H.D. (Daniel)"
           },
-          "home_rating": 1673.0,
-          "away_rating": 1852.0,
+          "home_rating": 1698.0,
+          "away_rating": 1858.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -1031,8 +1031,8 @@
             "id": "2587341",
             "name": "Muijlwijk van, T.R. (Tycho)"
           },
-          "home_rating": 1696.0,
-          "away_rating": 1722.0,
+          "home_rating": 1695.0,
+          "away_rating": 1708.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -1051,8 +1051,8 @@
             "id": "2573988",
             "name": "Butzelaar, C. (Cor)"
           },
-          "home_rating": 1650.0,
-          "away_rating": 1569.0,
+          "home_rating": 1679.0,
+          "away_rating": 1552.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -1071,8 +1071,8 @@
             "id": "2597711",
             "name": "Brevoort, A.H.J. (Aaron)"
           },
-          "home_rating": 1591.0,
-          "away_rating": 1453.0,
+          "home_rating": 1571.0,
+          "away_rating": 1495.0,
           "home_color": "white",
           "score": [
             0.0,
@@ -1091,8 +1091,8 @@
             "id": "2705765",
             "name": "Leferink, M. (Maxim)"
           },
-          "home_rating": 1648.0,
-          "away_rating": 1559.0,
+          "home_rating": 1638.0,
+          "away_rating": 1552.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -1111,7 +1111,7 @@
             "id": "2606516",
             "name": "Gorcum van, R. (Ruben)"
           },
-          "home_rating": 1578.0,
+          "home_rating": 1583.0,
           "away_rating": 0.0,
           "home_color": "white",
           "score": [
@@ -1131,8 +1131,8 @@
             "id": "2597800",
             "name": "Roelvink, W.L.T. (Willem)"
           },
-          "home_rating": 1586.0,
-          "away_rating": 1521.0,
+          "home_rating": 1573.0,
+          "away_rating": 1572.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -1151,7 +1151,7 @@
             "id": "2599718",
             "name": "Li, L. (Luca)"
           },
-          "home_rating": 1303.0,
+          "home_rating": 1259.0,
           "away_rating": 0.0,
           "home_color": "white",
           "score": [
@@ -1187,8 +1187,8 @@
             "id": "2569030",
             "name": "Smit, G. (Gorrit)"
           },
-          "home_rating": 1536.0,
-          "away_rating": 1700.0,
+          "home_rating": 1533.0,
+          "away_rating": 1705.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -1207,8 +1207,8 @@
             "id": "2574877",
             "name": "Jong de, T. (Tjeerd)"
           },
-          "home_rating": 1411.0,
-          "away_rating": 1701.0,
+          "home_rating": 1393.0,
+          "away_rating": 1697.0,
           "home_color": "white",
           "score": [
             0.0,
@@ -1227,8 +1227,8 @@
             "id": "2577316",
             "name": "Kaemingk, W. (Walter)"
           },
-          "home_rating": 1466.0,
-          "away_rating": 1641.0,
+          "home_rating": 1452.0,
+          "away_rating": 1633.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -1247,8 +1247,8 @@
             "id": "2586571",
             "name": "Kok, S. (Simon)"
           },
-          "home_rating": 1577.0,
-          "away_rating": 1651.0,
+          "home_rating": 1607.0,
+          "away_rating": 1624.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -1267,7 +1267,7 @@
             "id": "2583234",
             "name": "Kaemingk, F. (Frank)"
           },
-          "home_rating": 1565.0,
+          "home_rating": 1551.0,
           "away_rating": 1547.0,
           "home_color": "black",
           "score": [
@@ -1287,8 +1287,8 @@
             "id": "2581220",
             "name": "Luijting, H. (Harmke)"
           },
-          "home_rating": 1589.0,
-          "away_rating": 1429.0,
+          "home_rating": 1601.0,
+          "away_rating": 1444.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -1327,7 +1327,7 @@
             "id": "2603126",
             "name": "Lesniak, A. (Artem)"
           },
-          "home_rating": 0.0,
+          "home_rating": 1240.0,
           "away_rating": 0.0,
           "home_color": "white",
           "score": [
@@ -1363,8 +1363,8 @@
             "id": "2569430",
             "name": "Leer, R.J. (Rob)"
           },
-          "home_rating": 1670.0,
-          "away_rating": 1650.0,
+          "home_rating": 1730.0,
+          "away_rating": 1651.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -1383,8 +1383,8 @@
             "id": "2576729",
             "name": "Wolters, R.S. (Rens)"
           },
-          "home_rating": 1711.0,
-          "away_rating": 1655.0,
+          "home_rating": 1750.0,
+          "away_rating": 1635.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -1403,8 +1403,8 @@
             "id": "2582722",
             "name": "Brink van den, R.R. (Raj)"
           },
-          "home_rating": 1646.0,
-          "away_rating": 1660.0,
+          "home_rating": 1611.0,
+          "away_rating": 1695.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -1423,8 +1423,8 @@
             "id": "2605757",
             "name": "With de, C. (Chris)"
           },
-          "home_rating": 0.0,
-          "away_rating": 1624.0,
+          "home_rating": 1703.0,
+          "away_rating": 1615.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -1443,8 +1443,8 @@
             "id": "2574564",
             "name": "Beelen van, J.H. (Jaap-Hille)"
           },
-          "home_rating": 1478.0,
-          "away_rating": 1744.0,
+          "home_rating": 1513.0,
+          "away_rating": 1740.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -1463,8 +1463,8 @@
             "id": "2594547",
             "name": "Holsappel, W. (Wilmer)"
           },
-          "home_rating": 1357.0,
-          "away_rating": 0.0,
+          "home_rating": 1441.0,
+          "away_rating": 1200.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -1484,7 +1484,7 @@
             "name": "Offringa, J.G. (Jan)"
           },
           "home_rating": 0.0,
-          "away_rating": 1681.0,
+          "away_rating": 1692.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -1503,8 +1503,8 @@
             "id": "2585905",
             "name": "Overeem, T. (Timothy)"
           },
-          "home_rating": 1480.0,
-          "away_rating": 1541.0,
+          "home_rating": 1535.0,
+          "away_rating": 1535.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -1539,8 +1539,8 @@
             "id": "2600401",
             "name": "Ripken, J.J.P. (Just)"
           },
-          "home_rating": 1655.0,
-          "away_rating": 1836.0,
+          "home_rating": 1635.0,
+          "away_rating": 1881.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -1559,8 +1559,8 @@
             "id": "2590497",
             "name": "Langbroek, J. (Jesper)"
           },
-          "home_rating": 1624.0,
-          "away_rating": 1750.0,
+          "home_rating": 1615.0,
+          "away_rating": 1708.0,
           "home_color": "white",
           "score": [
             0.5,
@@ -1579,8 +1579,8 @@
             "id": "2583614",
             "name": "Hooning, J.J. (Joost)"
           },
-          "home_rating": 1908.0,
-          "away_rating": 1742.0,
+          "home_rating": 1890.0,
+          "away_rating": 1752.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -1599,8 +1599,8 @@
             "id": "2570835",
             "name": "Schillemans, A.J.J.M. (Ton)"
           },
-          "home_rating": 1660.0,
-          "away_rating": 1737.0,
+          "home_rating": 1695.0,
+          "away_rating": 1718.0,
           "home_color": "white",
           "score": [
             0.5,
@@ -1619,8 +1619,8 @@
             "id": "2576148",
             "name": "Joosten, M.W. (Maarten)"
           },
-          "home_rating": 1681.0,
-          "away_rating": 1637.0,
+          "home_rating": 1692.0,
+          "away_rating": 1626.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -1639,8 +1639,8 @@
             "id": "2609934",
             "name": "Plette, E. (Eibert)"
           },
-          "home_rating": 1488.0,
-          "away_rating": 1639.0,
+          "home_rating": 1477.0,
+          "away_rating": 1717.0,
           "home_color": "white",
           "score": [
             0.0,
@@ -1659,8 +1659,8 @@
             "id": "2605035",
             "name": "Broersen, J.T. (Jacco)"
           },
-          "home_rating": 0.0,
-          "away_rating": 1537.0,
+          "home_rating": 1748.0,
+          "away_rating": 1552.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -1679,8 +1679,8 @@
             "id": "2600515",
             "name": "Martensen, M. (Margriet)"
           },
-          "home_rating": 1541.0,
-          "away_rating": 1480.0,
+          "home_rating": 1535.0,
+          "away_rating": 1471.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -1715,8 +1715,8 @@
             "id": "2589754",
             "name": "Akbar, A. (Aahil)"
           },
-          "home_rating": 1744.0,
-          "away_rating": 1842.0,
+          "home_rating": 1764.0,
+          "away_rating": 1866.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -1735,8 +1735,8 @@
             "id": "2573347",
             "name": "Beers, P.J. (Pim)"
           },
-          "home_rating": 1700.0,
-          "away_rating": 1870.0,
+          "home_rating": 1705.0,
+          "away_rating": 1871.0,
           "home_color": "white",
           "score": [
             0.5,
@@ -1755,8 +1755,8 @@
             "id": "2600396",
             "name": "Ganesh, S. (Sriharithra)"
           },
-          "home_rating": 1701.0,
-          "away_rating": 1670.0,
+          "home_rating": 1697.0,
+          "away_rating": 1730.0,
           "home_color": "black",
           "score": [
             0.5,
@@ -1775,8 +1775,8 @@
             "id": "2589755",
             "name": "Samala, G.G. (Gagan Gandiva)"
           },
-          "home_rating": 1641.0,
-          "away_rating": 1706.0,
+          "home_rating": 1633.0,
+          "away_rating": 1716.0,
           "home_color": "white",
           "score": [
             0.0,
@@ -1796,7 +1796,7 @@
             "name": "Karthikeyan, K. (Krishnah)"
           },
           "home_rating": 1547.0,
-          "away_rating": 0.0,
+          "away_rating": 1703.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -1815,8 +1815,8 @@
             "id": "2603993",
             "name": "Cuba de, A. (Alice)"
           },
-          "home_rating": 1429.0,
-          "away_rating": 1478.0,
+          "home_rating": 1444.0,
+          "away_rating": 1513.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -1835,8 +1835,8 @@
             "id": "2603994",
             "name": "Cuba de, E. (Emily)"
           },
-          "home_rating": 1409.0,
-          "away_rating": 1357.0,
+          "home_rating": 1420.0,
+          "away_rating": 1441.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -1891,8 +1891,8 @@
             "id": "2575834",
             "name": "Verduyn, B. (Ben)"
           },
-          "home_rating": 1843.0,
-          "away_rating": 1617.0,
+          "home_rating": 1846.0,
+          "away_rating": 1620.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -1911,8 +1911,8 @@
             "id": "2596262",
             "name": "Waninge, K. (Kai)"
           },
-          "home_rating": 1722.0,
-          "away_rating": 1411.0,
+          "home_rating": 1708.0,
+          "away_rating": 1393.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -1931,7 +1931,7 @@
             "id": "2609781",
             "name": "Post, K. (Kevin)"
           },
-          "home_rating": 1569.0,
+          "home_rating": 1552.0,
           "away_rating": 0.0,
           "home_color": "black",
           "score": [
@@ -1952,7 +1952,7 @@
             "name": "Dussen van der, C.C.J. (Kees)"
           },
           "home_rating": 0.0,
-          "away_rating": 1536.0,
+          "away_rating": 1533.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -1971,8 +1971,8 @@
             "id": "2576255",
             "name": "Smit, T. (Tom)"
           },
-          "home_rating": 1521.0,
-          "away_rating": 1577.0,
+          "home_rating": 1572.0,
+          "away_rating": 1607.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -1991,7 +1991,7 @@
             "id": "2605198",
             "name": "Hekman, P. (Peter)"
           },
-          "home_rating": 1559.0,
+          "home_rating": 1552.0,
           "away_rating": 0.0,
           "home_color": "white",
           "score": [
@@ -2031,8 +2031,8 @@
             "id": "2609935",
             "name": "Veen van, J.G.E. (Erik)"
           },
-          "home_rating": 1256.0,
-          "away_rating": 0.0,
+          "home_rating": 1261.0,
+          "away_rating": 1240.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -2067,8 +2067,8 @@
             "id": "2600961",
             "name": "Vaillant, P.E. (Paul)"
           },
-          "home_rating": 1692.0,
-          "away_rating": 1673.0,
+          "home_rating": 1658.0,
+          "away_rating": 1698.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -2087,8 +2087,8 @@
             "id": "2566425",
             "name": "Henneberke, G.A. (George)"
           },
-          "home_rating": 1544.0,
-          "away_rating": 1696.0,
+          "home_rating": 1571.0,
+          "away_rating": 1695.0,
           "home_color": "white",
           "score": [
             0.5,
@@ -2107,8 +2107,8 @@
             "id": "2571982",
             "name": "Hobert, J.G.J. (Jos)"
           },
-          "home_rating": 1543.0,
-          "away_rating": 1650.0,
+          "home_rating": 1524.0,
+          "away_rating": 1679.0,
           "home_color": "black",
           "score": [
             0.0,
@@ -2127,8 +2127,8 @@
             "id": "2571408",
             "name": "Crompvoets, R.M. (Robert)"
           },
-          "home_rating": 1555.0,
-          "away_rating": 1688.0,
+          "home_rating": 1542.0,
+          "away_rating": 1712.0,
           "home_color": "white",
           "score": [
             0.0,
@@ -2147,8 +2147,8 @@
             "id": "2577079",
             "name": "Bouwhuis, G.J. (Jan)"
           },
-          "home_rating": 1610.0,
-          "away_rating": 1525.0,
+          "home_rating": 1620.0,
+          "away_rating": 1528.0,
           "home_color": "black",
           "score": [
             1.0,
@@ -2167,8 +2167,8 @@
             "id": "2582091",
             "name": "Atalyan, T. (Thomas)"
           },
-          "home_rating": 0.0,
-          "away_rating": 1578.0,
+          "home_rating": 1659.0,
+          "away_rating": 1583.0,
           "home_color": "white",
           "score": [
             0.0,
@@ -2207,8 +2207,8 @@
             "id": "2609726",
             "name": "Steeman, R.P.M. (Robert)"
           },
-          "home_rating": 1304.0,
-          "away_rating": 1303.0,
+          "home_rating": 1387.0,
+          "away_rating": 1259.0,
           "home_color": "white",
           "score": [
             1.0,
@@ -2413,5 +2413,5 @@
       "status": "scheduled"
     }
   ],
-  "updated_at": "2026-12-02T06:34:38.873523+00:00"
+  "updated_at": "2026-12-03T11:00:46.557185+00:00"
 }
