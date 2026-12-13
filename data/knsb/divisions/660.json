@@ -9,72 +9,72 @@
       "id": "7020",
       "name": "Apeldoorn 2",
       "position": 1,
-      "match_points": 8.0,
-      "board_points": 24.0,
+      "match_points": 10.0,
+      "board_points": 29.0,
       "source_url": "https://knsb.netstand.nl/teams/view/7020"
     },
     {
       "id": "7026",
       "name": "Blerick 1",
       "position": 2,
-      "match_points": 8.0,
-      "board_points": 21.5,
+      "match_points": 10.0,
+      "board_points": 26.0,
       "source_url": "https://knsb.netstand.nl/teams/view/7026"
     },
     {
-      "id": "7019",
-      "name": "Maastricht 1",
+      "id": "7021",
+      "name": "BSV Bennekom 1",
       "position": 3,
-      "match_points": 5.0,
-      "board_points": 16.5,
-      "source_url": "https://knsb.netstand.nl/teams/view/7019"
+      "match_points": 6.0,
+      "board_points": 20.0,
+      "source_url": "https://knsb.netstand.nl/teams/view/7021"
     },
     {
       "id": "7017",
       "name": "Zuid Limburg 2",
       "position": 4,
-      "match_points": 5.0,
-      "board_points": 14.5,
+      "match_points": 6.0,
+      "board_points": 18.5,
       "source_url": "https://knsb.netstand.nl/teams/view/7017"
+    },
+    {
+      "id": "7019",
+      "name": "Maastricht 1",
+      "position": 5,
+      "match_points": 5.0,
+      "board_points": 19.5,
+      "source_url": "https://knsb.netstand.nl/teams/view/7019"
     },
     {
       "id": "7024",
       "name": "KiNG 1",
-      "position": 5,
-      "match_points": 4.0,
-      "board_points": 16.5,
-      "source_url": "https://knsb.netstand.nl/teams/view/7024"
-    },
-    {
-      "id": "7021",
-      "name": "BSV Bennekom 1",
       "position": 6,
       "match_points": 4.0,
-      "board_points": 15.0,
-      "source_url": "https://knsb.netstand.nl/teams/view/7021"
-    },
-    {
-      "id": "7023",
-      "name": "ASV 1",
-      "position": 7,
-      "match_points": 3.0,
-      "board_points": 17.0,
-      "source_url": "https://knsb.netstand.nl/teams/view/7023"
+      "board_points": 20.0,
+      "source_url": "https://knsb.netstand.nl/teams/view/7024"
     },
     {
       "id": "7025",
       "name": "En Passant 1",
-      "position": 8,
-      "match_points": 2.0,
-      "board_points": 13.0,
+      "position": 7,
+      "match_points": 4.0,
+      "board_points": 18.0,
       "source_url": "https://knsb.netstand.nl/teams/view/7025"
+    },
+    {
+      "id": "7023",
+      "name": "ASV 1",
+      "position": 8,
+      "match_points": 3.0,
+      "board_points": 20.0,
+      "source_url": "https://knsb.netstand.nl/teams/view/7023"
     },
     {
       "id": "7022",
       "name": "BSG 1",
       "position": 9,
-      "match_points": 1.0,
-      "board_points": 11.5,
+      "match_points": 2.0,
+      "board_points": 15.5,
       "source_url": "https://knsb.netstand.nl/teams/view/7022"
     },
     {
@@ -82,7 +82,7 @@
       "name": "Paul Keres 3",
       "position": 10,
       "match_points": 0.0,
-      "board_points": 10.5,
+      "board_points": 13.5,
       "source_url": "https://knsb.netstand.nl/teams/view/7018"
     }
   ],
@@ -3660,11 +3660,175 @@
       "date": "2026-12-12",
       "home": "7026",
       "away": "7024",
-      "score": null,
-      "raw_score": "",
+      "score": [
+        4.5,
+        3.5
+      ],
+      "raw_score": "4.5 - 3.5",
       "source_url": "https://knsb.netstand.nl/pairings/view/22910",
-      "boards": [],
-      "status": "scheduled"
+      "boards": [
+        {
+          "board": 1,
+          "home_player": {
+            "id": "2570535",
+            "name": "Dambacher, M. (Martijn)"
+          },
+          "away_player": {
+            "id": "2573514",
+            "name": "Haast, M.J.A. (Mark)"
+          },
+          "home_rating": 2462.0,
+          "away_rating": 2409.0,
+          "home_color": "black",
+          "score": [
+            0.5,
+            0.5
+          ],
+          "forfeit": false,
+          "raw_score": "½ - ½"
+        },
+        {
+          "board": 2,
+          "home_player": {
+            "id": "2583033",
+            "name": "Chocenka, D. (Dmitrijus)"
+          },
+          "away_player": {
+            "id": "2573699",
+            "name": "Moor de, E.A.J. (Eric)"
+          },
+          "home_rating": 2329.0,
+          "away_rating": 2115.0,
+          "home_color": "white",
+          "score": [
+            0.5,
+            0.5
+          ],
+          "forfeit": false,
+          "raw_score": "½ - ½"
+        },
+        {
+          "board": 3,
+          "home_player": {
+            "id": "2609808",
+            "name": "Nabuurs, J. (Joep)"
+          },
+          "away_player": {
+            "id": "2570706",
+            "name": "Berg van den, B. (Bram)"
+          },
+          "home_rating": 2261.0,
+          "away_rating": 2256.0,
+          "home_color": "black",
+          "score": [
+            1.0,
+            0.0
+          ],
+          "forfeit": false,
+          "raw_score": "1 - 0"
+        },
+        {
+          "board": 4,
+          "home_player": {
+            "id": "2574225",
+            "name": "Becker, M. (Marcel)"
+          },
+          "away_player": {
+            "id": "2575228",
+            "name": "Vereggen, L. (Lars)"
+          },
+          "home_rating": 2302.0,
+          "away_rating": 2340.0,
+          "home_color": "white",
+          "score": [
+            0.0,
+            1.0
+          ],
+          "forfeit": false,
+          "raw_score": "0 - 1"
+        },
+        {
+          "board": 5,
+          "home_player": {
+            "id": "2578667",
+            "name": "Heinert, E. (Eugen)"
+          },
+          "away_player": {
+            "id": "2575060",
+            "name": "Schouten, J.A.J. (Jordy)"
+          },
+          "home_rating": 2188.0,
+          "away_rating": 2164.0,
+          "home_color": "black",
+          "score": [
+            0.5,
+            0.5
+          ],
+          "forfeit": false,
+          "raw_score": "½ - ½"
+        },
+        {
+          "board": 6,
+          "home_player": {
+            "id": "2609809",
+            "name": "Nabuurs, M. (Mart)"
+          },
+          "away_player": {
+            "id": "2600771",
+            "name": "Verhoeven, R. (Robin)"
+          },
+          "home_rating": 2311.0,
+          "away_rating": 2065.0,
+          "home_color": "white",
+          "score": [
+            1.0,
+            0.0
+          ],
+          "forfeit": false,
+          "raw_score": "1 - 0"
+        },
+        {
+          "board": 7,
+          "home_player": {
+            "id": "2605240",
+            "name": "Reuter, J.F. (Julian-Frank)"
+          },
+          "away_player": {
+            "id": "2574764",
+            "name": "Kaufmann, T.F.C. (Thomas)"
+          },
+          "home_rating": 2200.0,
+          "away_rating": 2010.0,
+          "home_color": "black",
+          "score": [
+            0.5,
+            0.5
+          ],
+          "forfeit": false,
+          "raw_score": "½ - ½"
+        },
+        {
+          "board": 8,
+          "home_player": {
+            "id": "2607531",
+            "name": "Hagemeister, P.H. (Philipp)"
+          },
+          "away_player": {
+            "id": "2568549",
+            "name": "Clijsen, M.C. (Mark)"
+          },
+          "home_rating": 2120.0,
+          "away_rating": 2127.0,
+          "home_color": "white",
+          "score": [
+            0.5,
+            0.5
+          ],
+          "forfeit": false,
+          "raw_score": "½ - ½"
+        }
+      ],
+      "status": "completed"
     },
     {
       "id": "22911",
@@ -3672,11 +3836,175 @@
       "date": "2026-12-12",
       "home": "7025",
       "away": "7023",
-      "score": null,
-      "raw_score": "",
+      "score": [
+        5.0,
+        3.0
+      ],
+      "raw_score": "5 - 3",
       "source_url": "https://knsb.netstand.nl/pairings/view/22911",
-      "boards": [],
-      "status": "scheduled"
+      "boards": [
+        {
+          "board": 1,
+          "home_player": {
+            "id": "2569385",
+            "name": "Vedder, H.L. (Richard)"
+          },
+          "away_player": {
+            "id": "2569791",
+            "name": "Rijn van, W.A. (Wouter)"
+          },
+          "home_rating": 2240.0,
+          "away_rating": 2181.0,
+          "home_color": "black",
+          "score": [
+            1.0,
+            0.0
+          ],
+          "forfeit": false,
+          "raw_score": "1 - 0"
+        },
+        {
+          "board": 2,
+          "home_player": {
+            "id": "2596177",
+            "name": "Groep van de, W. (William)"
+          },
+          "away_player": {
+            "id": "2565736",
+            "name": "Wilgenhof, O. (Otto)"
+          },
+          "home_rating": 2036.0,
+          "away_rating": 2161.0,
+          "home_color": "white",
+          "score": [
+            0.0,
+            1.0
+          ],
+          "forfeit": false,
+          "raw_score": "0 - 1"
+        },
+        {
+          "board": 3,
+          "home_player": {
+            "id": "2573792",
+            "name": "Reichardt, J.M. (Jasper)"
+          },
+          "away_player": {
+            "id": "2610815",
+            "name": "Vos, T.C. (Tjark)"
+          },
+          "home_rating": 1940.0,
+          "away_rating": 2255.0,
+          "home_color": "black",
+          "score": [
+            0.0,
+            1.0
+          ],
+          "forfeit": false,
+          "raw_score": "0 - 1"
+        },
+        {
+          "board": 4,
+          "home_player": {
+            "id": "2567716",
+            "name": "Vedder, H.R. (Henk)"
+          },
+          "away_player": {
+            "id": "2596152",
+            "name": "Frederiks, J. (Jesse)"
+          },
+          "home_rating": 2363.0,
+          "away_rating": 2112.0,
+          "home_color": "white",
+          "score": [
+            1.0,
+            0.0
+          ],
+          "forfeit": false,
+          "raw_score": "1 - 0"
+        },
+        {
+          "board": 5,
+          "home_player": {
+            "id": "2575518",
+            "name": "Pel van, G. (Gerben)"
+          },
+          "away_player": {
+            "id": "2568426",
+            "name": "Schleipfenbauer, F. (Frank)"
+          },
+          "home_rating": 2099.0,
+          "away_rating": 2092.0,
+          "home_color": "black",
+          "score": [
+            1.0,
+            0.0
+          ],
+          "forfeit": false,
+          "raw_score": "1 - 0"
+        },
+        {
+          "board": 6,
+          "home_player": {
+            "id": "2576348",
+            "name": "Reichardt, R.C.R. (Robin)"
+          },
+          "away_player": {
+            "id": "2565952",
+            "name": "Hoogland, D. (Dirk)"
+          },
+          "home_rating": 2088.0,
+          "away_rating": 2117.0,
+          "home_color": "white",
+          "score": [
+            1.0,
+            0.0
+          ],
+          "forfeit": false,
+          "raw_score": "1 - 0"
+        },
+        {
+          "board": 7,
+          "home_player": {
+            "id": "2576350",
+            "name": "Reichardt, T. (Thomas)"
+          },
+          "away_player": {
+            "id": "2596277",
+            "name": "Gunther, J.C.A. (Justin)"
+          },
+          "home_rating": 1977.0,
+          "away_rating": 2071.0,
+          "home_color": "black",
+          "score": [
+            0.0,
+            1.0
+          ],
+          "forfeit": false,
+          "raw_score": "0 - 1"
+        },
+        {
+          "board": 8,
+          "home_player": {
+            "id": "2569462",
+            "name": "Drent, S. (Sjoerd)"
+          },
+          "away_player": {
+            "id": "2572856",
+            "name": "Maassen van den Brink, K.J. (Koen)"
+          },
+          "home_rating": 1971.0,
+          "away_rating": 2072.0,
+          "home_color": "white",
+          "score": [
+            1.0,
+            0.0
+          ],
+          "forfeit": false,
+          "raw_score": "1 - 0"
+        }
+      ],
+      "status": "completed"
     },
     {
       "id": "22912",
@@ -3684,11 +4012,175 @@
       "date": "2026-12-12",
       "home": "7017",
       "away": "7022",
-      "score": null,
-      "raw_score": "",
+      "score": [
+        4.0,
+        4.0
+      ],
+      "raw_score": "4 - 4",
       "source_url": "https://knsb.netstand.nl/pairings/view/22912",
-      "boards": [],
-      "status": "scheduled"
+      "boards": [
+        {
+          "board": 1,
+          "home_player": {
+            "id": "2573001",
+            "name": "Miesen, F. (Fabian)"
+          },
+          "away_player": {
+            "id": "2573059",
+            "name": "Groote de, E. (Ewoud)"
+          },
+          "home_rating": 2163.0,
+          "away_rating": 2201.0,
+          "home_color": "black",
+          "score": [
+            0.0,
+            1.0
+          ],
+          "forfeit": false,
+          "raw_score": "0 - 1"
+        },
+        {
+          "board": 2,
+          "home_player": {
+            "id": "2583178",
+            "name": "Perkampus, L. (Laurin)"
+          },
+          "away_player": {
+            "id": "2577024",
+            "name": "Brouwer, R. (Rein)"
+          },
+          "home_rating": 2188.0,
+          "away_rating": 2125.0,
+          "home_color": "white",
+          "score": [
+            0.5,
+            0.5
+          ],
+          "forfeit": false,
+          "raw_score": "½ - ½"
+        },
+        {
+          "board": 3,
+          "home_player": {
+            "id": "2572825",
+            "name": "Simenon, J. (Jozef)"
+          },
+          "away_player": {
+            "id": "2567153",
+            "name": "Heijden van der, A.C. (Ton)"
+          },
+          "home_rating": 2284.0,
+          "away_rating": 2225.0,
+          "home_color": "black",
+          "score": [
+            1.0,
+            0.0
+          ],
+          "forfeit": false,
+          "raw_score": "1 - 0"
+        },
+        {
+          "board": 4,
+          "home_player": {
+            "id": "2600704",
+            "name": "Gupta, A. (Akul)"
+          },
+          "away_player": {
+            "id": "2566570",
+            "name": "Poel van der, H. (Henk)"
+          },
+          "home_rating": 2077.0,
+          "away_rating": 2200.0,
+          "home_color": "white",
+          "score": [
+            0.5,
+            0.5
+          ],
+          "forfeit": false,
+          "raw_score": "½ - ½"
+        },
+        {
+          "board": 5,
+          "home_player": {
+            "id": "2572999",
+            "name": "Spronkmans, S. (Stefan)"
+          },
+          "away_player": {
+            "id": "2593792",
+            "name": "Clopés Llahi, J. (Judit)"
+          },
+          "home_rating": 2103.0,
+          "away_rating": 2132.0,
+          "home_color": "black",
+          "score": [
+            0.5,
+            0.5
+          ],
+          "forfeit": false,
+          "raw_score": "½ - ½"
+        },
+        {
+          "board": 6,
+          "home_player": {
+            "id": "2574849",
+            "name": "Mon de, G. (Gino)"
+          },
+          "away_player": {
+            "id": "2572625",
+            "name": "Groote de, J. (Jesper)"
+          },
+          "home_rating": 2048.0,
+          "away_rating": 2165.0,
+          "home_color": "white",
+          "score": [
+            0.0,
+            1.0
+          ],
+          "forfeit": false,
+          "raw_score": "0 - 1"
+        },
+        {
+          "board": 7,
+          "home_player": {
+            "id": "2573709",
+            "name": "Seip, R. (Rien)"
+          },
+          "away_player": {
+            "id": "2578175",
+            "name": "Brouwer, T. (Timon)"
+          },
+          "home_rating": 1938.0,
+          "away_rating": 1930.0,
+          "home_color": "black",
+          "score": [
+            1.0,
+            0.0
+          ],
+          "forfeit": false,
+          "raw_score": "1 - 0"
+        },
+        {
+          "board": 8,
+          "home_player": {
+            "id": "2570054",
+            "name": "Mengerink, Y. (Ynze)"
+          },
+          "away_player": {
+            "id": "2573427",
+            "name": "Hilhorst, R. (Ruben)"
+          },
+          "home_rating": 2050.0,
+          "away_rating": 1953.0,
+          "home_color": "white",
+          "score": [
+            0.5,
+            0.5
+          ],
+          "forfeit": false,
+          "raw_score": "½ - ½"
+        }
+      ],
+      "status": "completed"
     },
     {
       "id": "22913",
@@ -3696,11 +4188,175 @@
       "date": "2026-12-12",
       "home": "7018",
       "away": "7021",
-      "score": null,
-      "raw_score": "",
+      "score": [
+        3.0,
+        5.0
+      ],
+      "raw_score": "3 - 5",
       "source_url": "https://knsb.netstand.nl/pairings/view/22913",
-      "boards": [],
-      "status": "scheduled"
+      "boards": [
+        {
+          "board": 1,
+          "home_player": {
+            "id": "2568895",
+            "name": "Beer de, D. (Dirk)"
+          },
+          "away_player": {
+            "id": "2609844",
+            "name": "Roebers, E.A. (Eline)"
+          },
+          "home_rating": 2186.0,
+          "away_rating": 2443.0,
+          "home_color": "black",
+          "score": [
+            0.5,
+            0.5
+          ],
+          "forfeit": false,
+          "raw_score": "½ - ½"
+        },
+        {
+          "board": 2,
+          "home_player": {
+            "id": "2571052",
+            "name": "Smits, M. (Mark)"
+          },
+          "away_player": {
+            "id": "2605113",
+            "name": "Roebers, B.M. (Bregje)"
+          },
+          "home_rating": 2142.0,
+          "away_rating": 2061.0,
+          "home_color": "white",
+          "score": [
+            0.0,
+            1.0
+          ],
+          "forfeit": false,
+          "raw_score": "0 - 1"
+        },
+        {
+          "board": 3,
+          "home_player": {
+            "id": "2569511",
+            "name": "Fliert van de, W. (Willem)"
+          },
+          "away_player": {
+            "id": "2604946",
+            "name": "Reinderman, D. (Dimitri)"
+          },
+          "home_rating": 2117.0,
+          "away_rating": 2531.0,
+          "home_color": "black",
+          "score": [
+            0.0,
+            1.0
+          ],
+          "forfeit": false,
+          "raw_score": "0 - 1"
+        },
+        {
+          "board": 4,
+          "home_player": {
+            "id": "2605064",
+            "name": "Ree van, T.K.P.C. (Thailo)"
+          },
+          "away_player": {
+            "id": "2565933",
+            "name": "Markering, M.A. (Martin)"
+          },
+          "home_rating": 2063.0,
+          "away_rating": 1904.0,
+          "home_color": "white",
+          "score": [
+            0.0,
+            1.0
+          ],
+          "forfeit": false,
+          "raw_score": "0 - 1"
+        },
+        {
+          "board": 5,
+          "home_player": {
+            "id": "2610575",
+            "name": "Arendonk van, P. (Polle)"
+          },
+          "away_player": {
+            "id": "2577140",
+            "name": "Bruil, R.A. (Rembrandt)"
+          },
+          "home_rating": 2174.0,
+          "away_rating": 2346.0,
+          "home_color": "black",
+          "score": [
+            0.0,
+            1.0
+          ],
+          "forfeit": false,
+          "raw_score": "0 - 1"
+        },
+        {
+          "board": 6,
+          "home_player": {
+            "id": "2601327",
+            "name": "Beljaars, A.C. (Arno)"
+          },
+          "away_player": {
+            "id": "2600844",
+            "name": "Glasbeek, S. (Steven)"
+          },
+          "home_rating": 2088.0,
+          "away_rating": 2004.0,
+          "home_color": "white",
+          "score": [
+            1.0,
+            0.0
+          ],
+          "forfeit": false,
+          "raw_score": "1 - 0"
+        },
+        {
+          "board": 7,
+          "home_player": {
+            "id": "2575524",
+            "name": "Schenk, A. (Andre)"
+          },
+          "away_player": {
+            "id": "2569778",
+            "name": "Hofstra, H.T.J. (Hotze Tette)"
+          },
+          "home_rating": 2054.0,
+          "away_rating": 2190.0,
+          "home_color": "black",
+          "score": [
+            0.5,
+            0.5
+          ],
+          "forfeit": false,
+          "raw_score": "½ - ½"
+        },
+        {
+          "board": 8,
+          "home_player": {
+            "id": "2600846",
+            "name": "Rill, G. (Gerard)"
+          },
+          "away_player": {
+            "id": "2565746",
+            "name": "Pauw, M.R. (Martijn)"
+          },
+          "home_rating": 2130.0,
+          "away_rating": 1986.0,
+          "home_color": "white",
+          "score": [
+            1.0,
+            0.0
+          ],
+          "forfeit": false,
+          "raw_score": "1 - 0"
+        }
+      ],
+      "status": "completed"
     },
     {
       "id": "22914",
@@ -3708,11 +4364,175 @@
       "date": "2026-12-12",
       "home": "7019",
       "away": "7020",
-      "score": null,
-      "raw_score": "",
+      "score": [
+        3.0,
+        5.0
+      ],
+      "raw_score": "3 - 5",
       "source_url": "https://knsb.netstand.nl/pairings/view/22914",
-      "boards": [],
-      "status": "scheduled"
+      "boards": [
+        {
+          "board": 1,
+          "home_player": {
+            "id": "2713693",
+            "name": "Juan Bartroli, P. (Pau)"
+          },
+          "away_player": {
+            "id": "2572048",
+            "name": "Dommelen van, M.W. (Martin)"
+          },
+          "home_rating": 2242.0,
+          "away_rating": 2234.0,
+          "home_color": "black",
+          "score": [
+            0.5,
+            0.5
+          ],
+          "forfeit": false,
+          "raw_score": "½ - ½"
+        },
+        {
+          "board": 2,
+          "home_player": {
+            "id": "2587755",
+            "name": "Bodický, M. (Michal)"
+          },
+          "away_player": {
+            "id": "2605163",
+            "name": "Otten, M. (Martijn)"
+          },
+          "home_rating": 2243.0,
+          "away_rating": 2232.0,
+          "home_color": "white",
+          "score": [
+            1.0,
+            0.0
+          ],
+          "forfeit": false,
+          "raw_score": "1 - 0"
+        },
+        {
+          "board": 3,
+          "home_player": {
+            "id": "2584406",
+            "name": "Kshirsagar, P.V. (Pranav)"
+          },
+          "away_player": {
+            "id": "2571599",
+            "name": "Rijnaarts, S. (Sjef)"
+          },
+          "home_rating": 2201.0,
+          "away_rating": 2293.0,
+          "home_color": "black",
+          "score": [
+            0.5,
+            0.5
+          ],
+          "forfeit": false,
+          "raw_score": "½ - ½"
+        },
+        {
+          "board": 4,
+          "home_player": {
+            "id": "2573355",
+            "name": "Veltman, J. (Jelmer)"
+          },
+          "away_player": {
+            "id": "2604618",
+            "name": "Kuipers, E.F. (Eelco)"
+          },
+          "home_rating": 2215.0,
+          "away_rating": 2281.0,
+          "home_color": "white",
+          "score": [
+            0.0,
+            1.0
+          ],
+          "forfeit": false,
+          "raw_score": "0 - 1"
+        },
+        {
+          "board": 5,
+          "home_player": {
+            "id": "2572449",
+            "name": "Skrijelj, R. (Redzep)"
+          },
+          "away_player": {
+            "id": "2567131",
+            "name": "Elburg van der, F. (Freddie)"
+          },
+          "home_rating": 2157.0,
+          "away_rating": 2231.0,
+          "home_color": "black",
+          "score": [
+            0.0,
+            1.0
+          ],
+          "forfeit": false,
+          "raw_score": "0 - 1"
+        },
+        {
+          "board": 6,
+          "home_player": {
+            "id": "2575269",
+            "name": "Laatum van, M.C. (Maarten)"
+          },
+          "away_player": {
+            "id": "2610551",
+            "name": "Ruijgrok, D.A. (Dennis)"
+          },
+          "home_rating": 1981.0,
+          "away_rating": 2277.0,
+          "home_color": "white",
+          "score": [
+            0.0,
+            1.0
+          ],
+          "forfeit": false,
+          "raw_score": "0 - 1"
+        },
+        {
+          "board": 7,
+          "home_player": {
+            "id": "2572809",
+            "name": "Ibrahim, A.A. (Ashraf)"
+          },
+          "away_player": {
+            "id": "2576454",
+            "name": "Wouters, C.R. (Casper)"
+          },
+          "home_rating": 1928.0,
+          "away_rating": 2102.0,
+          "home_color": "black",
+          "score": [
+            1.0,
+            0.0
+          ],
+          "forfeit": false,
+          "raw_score": "1 - 0"
+        },
+        {
+          "board": 8,
+          "home_player": {
+            "id": "2572996",
+            "name": "Zilverberg, J. (Jasper)"
+          },
+          "away_player": {
+            "id": "2570878",
+            "name": "Boel, M.E. (Marcel)"
+          },
+          "home_rating": 2026.0,
+          "away_rating": 2197.0,
+          "home_color": "white",
+          "score": [
+            0.0,
+            1.0
+          ],
+          "forfeit": false,
+          "raw_score": "0 - 1"
+        }
+      ],
+      "status": "completed"
     },
     {
       "id": "22915",
@@ -3955,5 +4775,5 @@
       "status": "scheduled"
     }
   ],
-  "updated_at": "2026-12-12T02:09:58.683417+00:00"
+  "updated_at": "2026-12-13T00:54:00.640839+00:00"
 }

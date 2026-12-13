@@ -11,7 +11,7 @@
           "name": "ASV 1"
         }
       ],
-      "updated_at": "2026-12-12T02:09:58.683417+00:00"
+      "updated_at": "2026-12-13T00:54:00.640839+00:00"
     },
     {
       "id": "663",
@@ -22,7 +22,7 @@
           "name": "ASV 2"
         }
       ],
-      "updated_at": "2026-12-12T02:10:11.097668+00:00"
+      "updated_at": "2026-12-13T00:54:13.225491+00:00"
     },
     {
       "id": "664",
@@ -33,7 +33,7 @@
           "name": "ASV 3"
         }
       ],
-      "updated_at": "2026-12-12T02:10:22.654234+00:00"
+      "updated_at": "2026-12-13T00:54:24.617128+00:00"
     },
     {
       "id": "669",
@@ -44,7 +44,7 @@
           "name": "ASV 4"
         }
       ],
-      "updated_at": "2026-12-12T02:10:34.408484+00:00"
+      "updated_at": "2026-12-13T00:54:35.797895+00:00"
     },
     {
       "id": "678",
@@ -55,7 +55,7 @@
           "name": "ASV 5"
         }
       ],
-      "updated_at": "2026-12-12T02:10:43.110840+00:00"
+      "updated_at": "2026-12-13T00:54:44.107674+00:00"
     },
     {
       "id": "680",
@@ -66,7 +66,7 @@
           "name": "ASV 6"
         }
       ],
-      "updated_at": "2026-12-12T02:10:51.222448+00:00"
+      "updated_at": "2026-12-13T00:54:52.453647+00:00"
     },
     {
       "id": "690",
@@ -77,7 +77,7 @@
           "name": "ASV 7"
         }
       ],
-      "updated_at": "2026-12-12T02:10:59.411947+00:00"
+      "updated_at": "2026-12-13T00:55:00.322620+00:00"
     },
     {
       "id": "701",
@@ -88,7 +88,7 @@
           "name": "ASV 9"
         }
       ],
-      "updated_at": "2026-12-12T02:11:08.657224+00:00"
+      "updated_at": "2026-12-13T00:55:10.370680+00:00"
     },
     {
       "id": "702",
@@ -99,7 +99,7 @@
           "name": "ASV 8"
         }
       ],
-      "updated_at": "2026-12-12T02:11:17.039360+00:00"
+      "updated_at": "2026-12-13T00:55:19.405405+00:00"
     }
   ],
   "teams": [
@@ -116,8 +116,8 @@
       "is_asv": false
     },
     {
-      "id": "7019",
-      "name": "Maastricht 1",
+      "id": "7021",
+      "name": "BSV Bennekom 1",
       "division_id": "660",
       "is_asv": false
     },
@@ -128,14 +128,20 @@
       "is_asv": false
     },
     {
+      "id": "7019",
+      "name": "Maastricht 1",
+      "division_id": "660",
+      "is_asv": false
+    },
+    {
       "id": "7024",
       "name": "KiNG 1",
       "division_id": "660",
       "is_asv": false
     },
     {
-      "id": "7021",
-      "name": "BSV Bennekom 1",
+      "id": "7025",
+      "name": "En Passant 1",
       "division_id": "660",
       "is_asv": false
     },
@@ -144,12 +150,6 @@
       "name": "ASV 1",
       "division_id": "660",
       "is_asv": true
-    },
-    {
-      "id": "7025",
-      "name": "En Passant 1",
-      "division_id": "660",
-      "is_asv": false
     },
     {
       "id": "7022",
@@ -176,12 +176,6 @@
       "is_asv": false
     },
     {
-      "id": "7055",
-      "name": "Laurierboom-Gambiet 1",
-      "division_id": "663",
-      "is_asv": false
-    },
-    {
       "id": "7052",
       "name": "ASC 1",
       "division_id": "663",
@@ -190,6 +184,12 @@
     {
       "id": "7048",
       "name": "WSG Winterswijk 1",
+      "division_id": "663",
+      "is_asv": false
+    },
+    {
+      "id": "7055",
+      "name": "Laurierboom-Gambiet 1",
       "division_id": "663",
       "is_asv": false
     },
@@ -206,6 +206,12 @@
       "is_asv": false
     },
     {
+      "id": "7049",
+      "name": "PION/Mook combinatie 1",
+      "division_id": "663",
+      "is_asv": false
+    },
+    {
       "id": "7047",
       "name": "Amersfoort 2",
       "division_id": "663",
@@ -218,9 +224,9 @@
       "is_asv": false
     },
     {
-      "id": "7049",
-      "name": "PION/Mook combinatie 1",
-      "division_id": "663",
+      "id": "7064",
+      "name": "Moira-Domtoren 1",
+      "division_id": "664",
       "is_asv": false
     },
     {
@@ -230,8 +236,8 @@
       "is_asv": false
     },
     {
-      "id": "7064",
-      "name": "Moira-Domtoren 1",
+      "id": "7059",
+      "name": "Leiderdorp 1",
       "division_id": "664",
       "is_asv": false
     },
@@ -242,8 +248,8 @@
       "is_asv": false
     },
     {
-      "id": "7059",
-      "name": "Leiderdorp 1",
+      "id": "7062",
+      "name": "Oud Zuylen Utrecht 1",
       "division_id": "664",
       "is_asv": false
     },
@@ -256,12 +262,6 @@
     {
       "id": "7058",
       "name": "Paul Keres 4",
-      "division_id": "664",
-      "is_asv": false
-    },
-    {
-      "id": "7062",
-      "name": "Oud Zuylen Utrecht 1",
       "division_id": "664",
       "is_asv": false
     },
@@ -290,12 +290,6 @@
       "is_asv": false
     },
     {
-      "id": "7124",
-      "name": "Almelo 2",
-      "division_id": "669",
-      "is_asv": false
-    },
-    {
       "id": "7126",
       "name": "Hoogland 1",
       "division_id": "669",
@@ -308,10 +302,10 @@
       "is_asv": false
     },
     {
-      "id": "7123",
-      "name": "ASV 4",
+      "id": "7124",
+      "name": "Almelo 2",
       "division_id": "669",
-      "is_asv": true
+      "is_asv": false
     },
     {
       "id": "7118",
@@ -320,20 +314,26 @@
       "is_asv": false
     },
     {
+      "id": "7123",
+      "name": "ASV 4",
+      "division_id": "669",
+      "is_asv": true
+    },
+    {
       "id": "7119",
       "name": "ENO 1",
       "division_id": "669",
       "is_asv": false
     },
     {
-      "id": "7122",
-      "name": "SG Max Euwe 4",
+      "id": "7120",
+      "name": "Doetinchem 1",
       "division_id": "669",
       "is_asv": false
     },
     {
-      "id": "7120",
-      "name": "Doetinchem 1",
+      "id": "7122",
+      "name": "SG Max Euwe 4",
       "division_id": "669",
       "is_asv": false
     },
@@ -368,26 +368,26 @@
       "is_asv": true
     },
     {
-      "id": "7206",
-      "name": "Veenendaal 3",
-      "division_id": "678",
-      "is_asv": false
-    },
-    {
       "id": "7211",
       "name": "Hardenberg 2",
       "division_id": "678",
       "is_asv": false
     },
     {
-      "id": "7205",
-      "name": "De Zeven Pionnen 1",
+      "id": "7206",
+      "name": "Veenendaal 3",
       "division_id": "678",
       "is_asv": false
     },
     {
       "id": "7210",
       "name": "Almelo 3",
+      "division_id": "678",
+      "is_asv": false
+    },
+    {
+      "id": "7205",
+      "name": "De Zeven Pionnen 1",
       "division_id": "678",
       "is_asv": false
     },
@@ -446,12 +446,6 @@
       "is_asv": false
     },
     {
-      "id": "7308",
-      "name": "Lonneker/Park Stokhorst 2",
-      "division_id": "690",
-      "is_asv": false
-    },
-    {
       "id": "7302",
       "name": "Rijssen 1",
       "division_id": "690",
@@ -460,6 +454,12 @@
     {
       "id": "7307",
       "name": "Drienerlo 1",
+      "division_id": "690",
+      "is_asv": false
+    },
+    {
+      "id": "7308",
+      "name": "Lonneker/Park Stokhorst 2",
       "division_id": "690",
       "is_asv": false
     },
@@ -500,6 +500,12 @@
       "is_asv": false
     },
     {
+      "id": "7390",
+      "name": "Veenendaal 4",
+      "division_id": "701",
+      "is_asv": false
+    },
+    {
       "id": "7391",
       "name": "DSG Pallas 3",
       "division_id": "701",
@@ -512,14 +518,14 @@
       "is_asv": false
     },
     {
-      "id": "7390",
-      "name": "Veenendaal 4",
+      "id": "7394",
+      "name": "Almelo 4",
       "division_id": "701",
       "is_asv": false
     },
     {
-      "id": "7394",
-      "name": "Almelo 4",
+      "id": "7395",
+      "name": "Edese Schaak Combinatie 4",
       "division_id": "701",
       "is_asv": false
     },
@@ -530,9 +536,9 @@
       "is_asv": true
     },
     {
-      "id": "7395",
-      "name": "Edese Schaak Combinatie 4",
-      "division_id": "701",
+      "id": "7398",
+      "name": "PION/Mook combinatie 3",
+      "division_id": "702",
       "is_asv": false
     },
     {
@@ -542,26 +548,14 @@
       "is_asv": true
     },
     {
-      "id": "7397",
-      "name": "SMB 3",
-      "division_id": "702",
-      "is_asv": false
-    },
-    {
-      "id": "7398",
-      "name": "PION/Mook combinatie 3",
-      "division_id": "702",
-      "is_asv": false
-    },
-    {
       "id": "7400",
       "name": "Apeldoorn 6",
       "division_id": "702",
       "is_asv": false
     },
     {
-      "id": "7399",
-      "name": "Tussen de Torens 2",
+      "id": "7397",
+      "name": "SMB 3",
       "division_id": "702",
       "is_asv": false
     },
@@ -572,14 +566,20 @@
       "is_asv": false
     },
     {
-      "id": "7402",
-      "name": "Wageningen 5",
+      "id": "7404",
+      "name": "HMC Den Bosch 6",
       "division_id": "702",
       "is_asv": false
     },
     {
-      "id": "7404",
-      "name": "HMC Den Bosch 6",
+      "id": "7399",
+      "name": "Tussen de Torens 2",
+      "division_id": "702",
+      "is_asv": false
+    },
+    {
+      "id": "7402",
+      "name": "Wageningen 5",
       "division_id": "702",
       "is_asv": false
     }
@@ -811,6 +811,11 @@
       "team_id": "7026"
     },
     {
+      "id": "2573427",
+      "name": "Hilhorst, R. (Ruben)",
+      "team_id": "7022"
+    },
+    {
       "id": "2569778",
       "name": "Hofstra, H.T.J. (Hotze Tette)",
       "team_id": "7021"
@@ -834,6 +839,11 @@
       "id": "2575075",
       "name": "IJzermans, C.G.J. (Cees)",
       "team_id": "7024"
+    },
+    {
+      "id": "2713693",
+      "name": "Juan Bartroli, P. (Pau)",
+      "team_id": "7019"
     },
     {
       "id": "2607283",
@@ -899,6 +909,11 @@
       "id": "2571152",
       "name": "Lammens, T.J. (Tim)",
       "team_id": "7020"
+    },
+    {
+      "id": "2572856",
+      "name": "Maassen van den Brink, K.J. (Koen)",
+      "team_id": "7023"
     },
     {
       "id": "2600917",
@@ -976,9 +991,19 @@
       "team_id": "7025"
     },
     {
+      "id": "2583178",
+      "name": "Perkampus, L. (Laurin)",
+      "team_id": "7017"
+    },
+    {
       "id": "2566570",
       "name": "Poel van der, H. (Henk)",
       "team_id": "7022"
+    },
+    {
+      "id": "2605064",
+      "name": "Ree van, T.K.P.C. (Thailo)",
+      "team_id": "7018"
     },
     {
       "id": "2576505",
@@ -1226,6 +1251,11 @@
       "team_id": "7054"
     },
     {
+      "id": "2606332",
+      "name": "Boekhorst, R.B.W.J. (Rene)",
+      "team_id": "7051"
+    },
+    {
       "id": "2567446",
       "name": "Boel, P. (Peter)",
       "team_id": "7053"
@@ -1269,6 +1299,11 @@
       "id": "2573882",
       "name": "Cloet de, J.L. (Jeanine)",
       "team_id": "7047"
+    },
+    {
+      "id": "2575492",
+      "name": "Cvetkovic, R. (Reinhard)",
+      "team_id": "7048"
     },
     {
       "id": "2573135",
@@ -1506,6 +1541,11 @@
       "team_id": "7051"
     },
     {
+      "id": "2571983",
+      "name": "Nispenrode van, T.H.N. (Thomas)",
+      "team_id": "7054"
+    },
+    {
       "id": "2570723",
       "name": "Onzen van, J. (Jeroen)",
       "team_id": "7054"
@@ -1571,9 +1611,19 @@
       "team_id": "7054"
     },
     {
+      "id": "2608276",
+      "name": "Rueb, S. (Sebastiaan)",
+      "team_id": "7055"
+    },
+    {
       "id": "2566730",
       "name": "Ruijter de, L. (Luuk)",
       "team_id": "7049"
+    },
+    {
+      "id": "2595641",
+      "name": "Samper, S. (Santiago)",
+      "team_id": "7047"
     },
     {
       "id": "2575308",
@@ -1656,6 +1706,11 @@
       "team_id": "7051"
     },
     {
+      "id": "2570058",
+      "name": "Vogel, J. (Jaap)",
+      "team_id": "7053"
+    },
+    {
       "id": "2574834",
       "name": "Vries de, E. (Emma)",
       "team_id": "7048"
@@ -1679,6 +1734,11 @@
       "id": "2566409",
       "name": "Weenink, W.A. (Anton)",
       "team_id": "7050"
+    },
+    {
+      "id": "2569093",
+      "name": "Weijers, T.F. (Theo)",
+      "team_id": "7055"
     },
     {
       "id": "2595983",
@@ -1709,6 +1769,16 @@
       "id": "2568233",
       "name": "Abrahamse, W. (Wouter)",
       "team_id": "7063"
+    },
+    {
+      "id": "2609762",
+      "name": "Alexandrov, M. (Matvey)",
+      "team_id": "7066"
+    },
+    {
+      "id": "2591839",
+      "name": "Arendonk van, B. (Bas)",
+      "team_id": "7060"
     },
     {
       "id": "2567930",
@@ -1754,6 +1824,11 @@
       "id": "2575154",
       "name": "Bosboom, A.G. (Ardin)",
       "team_id": "7057"
+    },
+    {
+      "id": "2567042",
+      "name": "Both, A. (Bert)",
+      "team_id": "7058"
     },
     {
       "id": "2568121",
@@ -1804,6 +1879,11 @@
       "id": "2567923",
       "name": "Dijk van, A.G. (Bram)",
       "team_id": "7061"
+    },
+    {
+      "id": "2572860",
+      "name": "Duman, M. (Murat)",
+      "team_id": "7063"
     },
     {
       "id": "2577705",
@@ -1966,6 +2046,16 @@
       "team_id": "7057"
     },
     {
+      "id": "2571960",
+      "name": "Lange de, H.J.G. (Hans)",
+      "team_id": "7062"
+    },
+    {
+      "id": "2603717",
+      "name": "Leenders, J.T.A. (Jeroen)",
+      "team_id": "7065"
+    },
+    {
       "id": "2572646",
       "name": "Leent van, D. (Dimitri)",
       "team_id": "7057"
@@ -2029,6 +2119,11 @@
       "id": "2579251",
       "name": "Nitrauw, P.K. (Peter)",
       "team_id": "7057"
+    },
+    {
+      "id": "-1",
+      "name": "NO",
+      "team_id": "7062"
     },
     {
       "id": "2574741",
@@ -2174,6 +2269,11 @@
       "id": "2568985",
       "name": "Timmermans, I. (Ivo)",
       "team_id": "7061"
+    },
+    {
+      "id": "2576790",
+      "name": "Titus, B.M. (Branco)",
+      "team_id": "7058"
     },
     {
       "id": "2567592",
@@ -2376,6 +2476,11 @@
       "team_id": "7119"
     },
     {
+      "id": "2577265",
+      "name": "Duijl van, N. (Niels)",
+      "team_id": "7121"
+    },
+    {
       "id": "2604295",
       "name": "Eigenraam, A.E. (Sander)",
       "team_id": "7126"
@@ -2466,6 +2571,11 @@
       "team_id": "7122"
     },
     {
+      "id": "2573155",
+      "name": "Hegeman, R.G.H. (Rob)",
+      "team_id": "7119"
+    },
+    {
       "id": "2607123",
       "name": "Heijndijk, M. (Marc)",
       "team_id": "7120"
@@ -2519,6 +2629,11 @@
       "id": "2605862",
       "name": "Ingen van, C.I. (Cor)",
       "team_id": "7125"
+    },
+    {
+      "id": "2607393",
+      "name": "Jaarsveld van, J. (Jitse)",
+      "team_id": "7122"
     },
     {
       "id": "2574276",
@@ -2871,6 +2986,11 @@
       "team_id": "7208"
     },
     {
+      "id": "2609339",
+      "name": "Bley, E.B. (Eoinlee)",
+      "team_id": "7209"
+    },
+    {
       "id": "2573320",
       "name": "Blom, L.H. (Lodewijk)",
       "team_id": "7206"
@@ -2899,6 +3019,11 @@
       "id": "2580428",
       "name": "Capel, R.C. (Robert)",
       "team_id": "7207"
+    },
+    {
+      "id": "2570069",
+      "name": "Capiteijns, C. (Cees)",
+      "team_id": "7206"
     },
     {
       "id": "2574081",
@@ -2954,6 +3079,11 @@
       "id": "2567404",
       "name": "Fassaert, D.J.M. (Désiré)",
       "team_id": "7209"
+    },
+    {
+      "id": "2576024",
+      "name": "Formanoij, P. (Paul)",
+      "team_id": "7212"
     },
     {
       "id": "2595593",
@@ -3176,6 +3306,11 @@
       "team_id": "7209"
     },
     {
+      "id": "2571636",
+      "name": "Schoenmakers, P.W.J. (Paul)",
+      "team_id": "7209"
+    },
+    {
       "id": "2600923",
       "name": "Schroën, F. (Ferry)",
       "team_id": "7207"
@@ -3189,6 +3324,11 @@
       "id": "2575652",
       "name": "Sittert van, M. (Marco)",
       "team_id": "7207"
+    },
+    {
+      "id": "2576098",
+      "name": "Sleen van der, J. (Jan)",
+      "team_id": "7206"
     },
     {
       "id": "2703989",
@@ -3254,6 +3394,11 @@
       "id": "2575289",
       "name": "Wissink, S. (Sander)",
       "team_id": "7205"
+    },
+    {
+      "id": "2577301",
+      "name": "Witmans, W.J.T. (Wisse)",
+      "team_id": "7209"
     },
     {
       "id": "2591641",
@@ -3351,6 +3496,16 @@
       "team_id": "7226"
     },
     {
+      "id": "2599531",
+      "name": "Diggele van, M. (Merijn)",
+      "team_id": "7226"
+    },
+    {
+      "id": "2606686",
+      "name": "Dijk van, E. (Erik)",
+      "team_id": "7226"
+    },
+    {
       "id": "2579704",
       "name": "Do, H. (Huong)",
       "team_id": "7223"
@@ -3369,6 +3524,11 @@
       "id": "2591349",
       "name": "Duong, R. (Ralf)",
       "team_id": "7224"
+    },
+    {
+      "id": "2582740",
+      "name": "Eefting, C. (Martijn)",
+      "team_id": "7228"
     },
     {
       "id": "2596116",
@@ -3526,6 +3686,11 @@
       "team_id": "7225"
     },
     {
+      "id": "2568533",
+      "name": "Nijland, H. (Hans)",
+      "team_id": "7228"
+    },
+    {
       "id": "2566779",
       "name": "Oosten van, A. (Arend)",
       "team_id": "7221"
@@ -3676,6 +3841,11 @@
       "team_id": "7226"
     },
     {
+      "id": "2594485",
+      "name": "Verweij, G.S. (Geert)",
+      "team_id": "7226"
+    },
+    {
       "id": "2570038",
       "name": "Viering, M.L.W.M. (Marc)",
       "team_id": "7227"
@@ -3689,6 +3859,11 @@
       "id": "2605329",
       "name": "Visch, G.M. (Gerald)",
       "team_id": "7225"
+    },
+    {
+      "id": "2581493",
+      "name": "Vleer, R. (Ren)",
+      "team_id": "7227"
     },
     {
       "id": "2612747",
@@ -3781,6 +3956,11 @@
       "team_id": "7302"
     },
     {
+      "id": "2606257",
+      "name": "Bruin de, D. (Dylan)",
+      "team_id": "7303"
+    },
+    {
       "id": "2572641",
       "name": "Brummelaar, J.L.J. (Lesley)",
       "team_id": "7302"
@@ -3811,9 +3991,24 @@
       "team_id": "7304"
     },
     {
+      "id": "2569865",
+      "name": "Eleveld, H.R. (Henk)",
+      "team_id": "7303"
+    },
+    {
+      "id": "2570209",
+      "name": "Engberink, T. (Tom)",
+      "team_id": "7308"
+    },
+    {
       "id": "2705237",
       "name": "Essen van, M. (Mylan)",
       "team_id": "7305"
+    },
+    {
+      "id": "2589297",
+      "name": "Goudbeek, W. (Wessel)",
+      "team_id": "7308"
     },
     {
       "id": "2706733",
@@ -3876,6 +4071,11 @@
       "team_id": "7303"
     },
     {
+      "id": "2595941",
+      "name": "Jacobs, P.J.C. (Pascal)",
+      "team_id": "7307"
+    },
+    {
       "id": "2606783",
       "name": "Kampstra, M. (Melle)",
       "team_id": "7306"
@@ -3884,6 +4084,11 @@
       "id": "2573531",
       "name": "Klein Essink, J. (Jeroen)",
       "team_id": "7308"
+    },
+    {
+      "id": "2569728",
+      "name": "Klein Langenhorst, G.H. (Gerard)",
+      "team_id": "7301"
     },
     {
       "id": "2572400",
@@ -4111,9 +4316,19 @@
       "team_id": "7306"
     },
     {
+      "id": "2715437",
+      "name": "Venema, A. (Aleksej)",
+      "team_id": "7305"
+    },
+    {
       "id": "2605422",
       "name": "Verberk, T. (Tom)",
       "team_id": "7306"
+    },
+    {
+      "id": "2570272",
+      "name": "Visser, C. (Cees)",
+      "team_id": "7303"
     },
     {
       "id": "2588762",
@@ -4194,6 +4409,11 @@
       "id": "2573347",
       "name": "Beers, P.J. (Pim)",
       "team_id": "7389"
+    },
+    {
+      "id": "2593488",
+      "name": "Beusekom van, M. (Marc)",
+      "team_id": "7390"
     },
     {
       "id": "2577079",
@@ -4281,6 +4501,11 @@
       "team_id": "7394"
     },
     {
+      "id": "2606313",
+      "name": "Faber, D. (Dick)",
+      "team_id": "7391"
+    },
+    {
       "id": "2594586",
       "name": "Fransen, D. (Kees)",
       "team_id": "7391"
@@ -4304,6 +4529,11 @@
       "id": "2603115",
       "name": "Hbaidi, A.K.M. (Anoud)",
       "team_id": "7393"
+    },
+    {
+      "id": "2608542",
+      "name": "Heemskerk, H. (Hugo)",
+      "team_id": "7392"
     },
     {
       "id": "2576147",
@@ -4344,6 +4574,11 @@
       "id": "2572034",
       "name": "Hovestadt, L.J.C. (Leo)",
       "team_id": "7390"
+    },
+    {
+      "id": "2605688",
+      "name": "Hussein Fathi Awad, O.H.F. (Omar)",
+      "team_id": "7393"
     },
     {
       "id": "2574877",
@@ -4409,6 +4644,11 @@
       "id": "2603910",
       "name": "Kleef van, B. (Benjamin)",
       "team_id": "7391"
+    },
+    {
+      "id": "2572505",
+      "name": "Kok, J.J. (Jan)",
+      "team_id": "7396"
     },
     {
       "id": "2586571",
@@ -4559,6 +4799,11 @@
       "id": "2576255",
       "name": "Smit, T. (Tom)",
       "team_id": "7395"
+    },
+    {
+      "id": "2599317",
+      "name": "Sorin, N. (Nobar)",
+      "team_id": "7394"
     },
     {
       "id": "2596749",
@@ -5071,6 +5316,11 @@
       "team_id": "7477"
     },
     {
+      "id": "2613071",
+      "name": "Thiel van, K. (Karel)",
+      "team_id": "7399"
+    },
+    {
       "id": "2602111",
       "name": "Vels, E.B. (Elcke)",
       "team_id": "7401"
@@ -5117,5 +5367,5 @@
     }
   ],
   "season": "KNSB competitie 2026-2027",
-  "updated_at": "2026-12-12T02:11:17.043490+00:00"
+  "updated_at": "2026-12-13T00:55:19.409473+00:00"
 }
