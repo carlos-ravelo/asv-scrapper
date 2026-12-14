@@ -4036,8 +4036,8 @@
             1.0,
             0.0
           ],
-          "forfeit": false,
-          "raw_score": "1 - 0"
+          "forfeit": true,
+          "raw_score": "1R - 0R"
         },
         {
           "board": 2,
@@ -4775,5 +4775,5 @@
       "status": "scheduled"
     }
   ],
-  "updated_at": "2026-12-13T00:54:24.617128+00:00"
+  "updated_at": "2026-12-14T00:32:58.104756+00:00"
 }
